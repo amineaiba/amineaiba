@@ -1,6 +1,6 @@
 <div align="center">
 
-# Aiba Amine
+# Hi, I'm Amine Aiba 👋
 
 **Software Engineer**
 
@@ -61,14 +61,14 @@ Software engineering student at USTHB, Algiers (4th year), focused on backend de
 
 ---
 
-## GitHub Stats
-
-![Stats](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=amineaiba&show_icons=true&theme=default&hide_title=true)
-![Top Languages](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=amineaiba&layout=compact&theme=default)
-![Streak](https://github-readme-streak-stats.herokuapp.com/?user=amineaiba&theme=default)
-
----
-
 ## How I Work
 
 Focused on system design — API design, database schema design, and scalability trade-offs.
+
+---
+
+<div align="center">
+
+📧 [amineaiba75@gmail.com](mailto:amineaiba75@gmail.com)
+
+</div>
