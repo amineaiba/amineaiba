@@ -14,4 +14,5 @@ I freelance, and I'm in my 4th year of Software Engineering at USTHB.
 
 Right now I'm building an AI app for e-commerce.
 
+Website: [amineaiba.vercel.app](https://amineaiba.vercel.app)\
 Email: [amineaiba75@gmail.com](mailto:amineaiba75@gmail.com)
